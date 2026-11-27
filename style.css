@@ -1,0 +1,255 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.header {
+  width: 100%;
+  padding: 1px 8%;
+  background: #235347;
+  box-shadow: 0 2px 15px #00000010;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+img{
+  width: 100px;
+}
+
+.navbar {
+  display: flex;
+  gap: 1.875rem;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #daf1de;
+  font-size: 1rem;
+  font-family: sans-serif;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #daf1de;
+}
+
+.header-btn {
+  padding: 10px 20px;
+  background: #daf1de;
+  color: #235347;
+  border: none  #163832;
+  border-radius: 26px;
+  cursor: pointer;
+  font-family: sans-serif;
+  font-size: 1rem;
+}
+.hero{
+  background-color: #163832;
+  padding: 40px 110px;
+}
+h1{
+  text-align: center;
+  color: #daf1de;
+  font-size: 4rem;
+  font-family: "Kumar One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.hero-content{
+  padding: 20px 0;
+  display: flex;
+}
+.hero-left-content{
+  width: 500px;
+}
+h2{
+  font-size: 2.5rem;
+  color: #daf1de;
+}
+.hero-left-content-aboutme{
+  padding: 30px 0;
+  font-size: 2rem;
+  color: #daf1de;
+}
+.hero-left-content-btn{
+  border: none;
+  background-color: #daf1de;
+  padding: 10px 25px;
+  font-size: 1rem;
+  border-top-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+.hero-right-content-card {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+  max-width: 600px;
+  margin-top: 30px;
+  position: relative;
+  left: 450px;
+  color: #163832;
+}
+
+.project-card {
+  grid-column: span 2;
+  min-height: 150px;
+  padding: 20px;
+  border-radius: 15px;
+
+  background: #daf1de;
+  border: 1px solid #333;
+  color: #163832;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+
+  animation: floating 3s ease-in-out infinite;
+  transition: 0.3s;
+}
+
+/* Pastdagi 2 ta card */
+.card-4 {
+  grid-column: 2 / span 2;
+}
+
+.card-5 {
+  grid-column: 4 / span 2;
+}
+
+/* Har bir card uchun alohida animatsiya */
+.card-1 {
+  animation-delay: 0s;
+}
+
+.card-2 {
+  animation-delay: 0.5s;
+}
+
+.card-3 {
+  animation-delay: 1s;
+}
+
+.card-4 {
+  animation-delay: 0.3s;
+}
+
+.card-5 {
+  animation-delay: 0.8s;
+}
+
+/* Floating animation */
+@keyframes floating {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* Hover effect */
+.project-card:hover {
+  background: #9bc7a2;
+  transform: scale(1.05);
+}
+
+.project-card span {
+  color: #163832;
+  font-size: 13px;
+  font-family: sans-serif;
+}
+
+.project-card h3 {
+  font-size: 18px;
+  font-family: sans-serif;
+  color: #163832;
+}
+
+.project-card p {
+  color: #163832;
+  font-size: 13px;
+  font-family: sans-serif;
+}
+
+
+.skills {
+  padding: 10px 3%;
+  background: #163832;
+  color: #daf1de;
+}
+
+.skills-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.skills-container h2 {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.skills-description {
+  margin-bottom: 40px;
+  font-size: 16px;
+}
+
+.skills-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 80px;
+}
+
+.skill-card {
+  background: #daf1de;
+  color: #163832;
+  padding: 35px 20px;
+  border-radius: 15px;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.skill-card h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.skill-card p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(22, 56, 50, 0.2);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .skills-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .skills-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    display: none;
+  }
+}
